@@ -1,10 +1,11 @@
 <!-- Action Network | TIME Person of the Year 2026 | CHART EMBED. Update the SNAPSHOTS array in the script. -->
 <div class="an-poty">
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 .an-poty{  --bg:#ffffff; --ink:#14181f; --muted:#5b6472; --line:#dfe3e8; --soft:#f4f6f8;
   --an-navy:#0b1f33; --an-green:#00a86b;
   --accent:var(--an-green); --grid:#e6e9ed; --tip:#14181f; --tipink:#ffffff; --up:#0b7a4b; --down:#c2362f;
-  background:var(--bg);color:var(--ink);font-family:inherit;font-size:16px;line-height:1.5;box-sizing:border-box;max-width:980px;margin:0 auto}
+  background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:-.003em;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss03';box-sizing:border-box;max-width:980px;margin:0 auto}
 .an-poty *{box-sizing:border-box}
 .an-poty .an-head{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap;background:var(--an-navy);color:#fff;padding:12px 16px;border-bottom:3px solid var(--an-green);border-radius:6px 6px 0 0}
 .an-poty .an-brand{font-weight:800;font-size:16px;letter-spacing:-.01em;color:#fff;border-left:4px solid var(--an-green);padding-left:10px;line-height:1.1}
@@ -27,10 +28,10 @@
 .an-poty .tip b{font-weight:700}
 .an-poty .tip .row{display:flex;justify-content:space-between;gap:14px}
 .an-poty .tip .d{opacity:.75;margin-bottom:3px}
-.an-poty .legend{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 18px}
-.an-poty .legend li{display:flex;align-items:baseline;gap:8px;font-size:15px;border-top:3px solid var(--c);padding-top:7px;margin:0}
-.an-poty .legend .nm{font-weight:650}
-.an-poty .legend .vl{margin-left:auto;font-variant-numeric:tabular-nums}
+.an-poty .legend{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px}
+.an-poty .legend li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:15px;border-top:3px solid var(--c);padding-top:7px;margin:0}
+.an-poty .legend .nm{font-weight:650;flex:1 0 100%}
+.an-poty .legend .vl{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}
 .an-poty .legend .dl{font-size:12.5px;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){.an-poty .tip{transition:none}}
 </style>
@@ -119,6 +120,74 @@ const SNAPSHOTS = [
       ["Taylor Swift", 0.753478, 1.0, 0.55],
       ["Ali G", 0.4, null, 0.4]
     ]
+  },
+  {
+    date: "2026-12-07",
+    rows: [
+      ["James Talarico", 26.506522, 25.0, 27.75],
+      ["Zohran Mamdani", 17.082609, 19.0, 15.5],
+      ["Keisha Lance Bottoms", 16.514851, null, 15.1],
+      ["Abdul El-Sayed", 16.0, 16.0, 16.0],
+      ["Scott Colom", 15.821739, 15.0, 16.5],
+      ["Annie Andrews", 14.821739, 14.0, 15.5],
+      ["Adam Hamilton", 14.273913, 14.0, 14.5],
+      ["Jon Ossoff", 13.821739, 13.0, 14.5],
+      ["Joshua Turek", 13.726087, 14.0, 13.5],
+      ["Gina Hinojosa", 13.643478, 12.0, 15.0],
+      ["Mary Peltola", 11.726087, 12.0, 11.5],
+      ["U.S. Democratic Party", 9.427049, 8.0, null],
+      ["Troy Jackson", 8.273913, 8.0, 8.5],
+      ["Roy Cooper", 7.904348, 9.0, 7.0],
+      ["Mark Carney", 7.726087, 8.0, 7.5],
+      ["Dario Amodei", 7.356087, 7.0, 7.65],
+      ["Donald Trump", 6.452174, 7.0, 6.0],
+      ["Pope Leo XIV", 6.438261, 6.0, 6.8],
+      ["Benjamin Netanyahu", 6.424783, 7.0, 5.95],
+      ["Gadi Eisenkot", 5.457895, null, 5.1],
+      ["Jensen Huang", 4.616522, 5.0, 4.3],
+      ["Ali Khamenei", 4.131579, null, 3.9],
+      ["Christina Koch", 4.109565, 4.0, 4.2],
+      ["Jeremy Hansen", 3.945217, 4.0, 3.9],
+      ["Victor Glover", 3.945217, 4.0, 3.9],
+      ["Mojtaba Khamenei", 3.917826, 4.0, 3.85],
+      ["Marco Rubio", 3.835652, 4.0, 3.7],
+      ["Alexandria Ocasio-Cortez", 3.753478, 4.0, 3.55],
+      ["Artificial Intelligence", 3.684783, 3.0, 4.25],
+      ["Hakeem Jeffries", 3.616522, 4.0, 3.3],
+      ["Mohammad-Bagher Ghalibaf", 3.082174, 3.0, 3.15],
+      ["Reid Wiseman", 3.068696, 4.0, 2.3],
+      ["Pete Hegseth", 2.945217, 3.0, 2.9],
+      ["Xi Jinping", 2.424783, 3.0, 1.95],
+      ["Alex Pretti", 2.24, 2.0, null],
+      ["Lionel Messi", 2.24, 2.0, null],
+      ["Renée Good", 2.24, 2.0, null],
+      ["Bad Bunny", 1.890435, 2.0, 1.8],
+      ["Péter Magyar", 1.890435, 2.0, 1.8],
+      ["Sam Altman", 1.890435, 2.0, 1.8],
+      ["Lula da Silva", 1.575217, 1.0, 2.05],
+      ["Elon Musk", 1.520435, 1.0, 1.95],
+      ["MrBeast", 1.479565, 2.0, 1.05],
+      ["Jason Duval or Lucia Caminos", 1.45, null, 1.45],
+      ["Shehbaz Sharif", 1.438261, 1.0, 1.8],
+      ["JD Vance", 1.41087, 1.0, 1.75],
+      ["ChatGPT", 1.37, 2.0, 0.85],
+      ["Jerome Powell", 1.356087, 1.0, 1.65],
+      ["Dolly Parton", 1.25, null, 1.25],
+      ["Bernie Sanders", 1.191739, 1.0, 1.35],
+      ["Jared Kushner", 1.136957, 1.0, 1.25],
+      ["Steve Witkoff", 1.136957, 1.0, 1.25],
+      ["Andy Burnham", 1.12, 1.0, null],
+      ["Chris Wright", 1.12, 1.0, null],
+      ["Christopher Nolan", 1.12, 1.0, null],
+      ["Erika Kirk", 1.12, 1.0, null],
+      ["Jacob Coxon", 1.12, 1.0, null],
+      ["Keira Knightley", 1.12, 1.0, null],
+      ["Kevin Warsh", 1.12, 1.0, null],
+      ["Susie Wiles", 1.12, 1.0, null],
+      ["Alysa Liu", 1.082174, 1.0, 1.15],
+      ["Taylor Swift", 0.561739, 1.0, 0.2],
+      ["Ali G", 0.15, null, 0.15]
+    ]
   }
 ];
 
@@ -130,7 +199,8 @@ const COLORS = {
   "Abdul El-Sayed": "#3b82f6",
   "Scott Colom": "#f59e0b",
   "Zohran Mamdani": "#e5484d",
-  "Adam Hamilton": "#8b5cf6"
+  "Adam Hamilton": "#8b5cf6",
+  "Keisha Lance Bottoms": "#ec4899"
 };
 const FALLBACK = ["#14b8a6", "#ec4899", "#64748b", "#84cc16", "#f97316"];
 
@@ -164,8 +234,8 @@ function deltaHTML(name) {
   const p = prevMap[name], c = latestMap[name];
   if (!p || !c) return "";
   const d = c[1] - p[1];
-  if (Math.abs(d) < 0.05) return '<span class="dl flat">0.0</span>';
-  return '<span class="dl ' + (d > 0 ? "up" : "down") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1) + '</span>';
+  if (Math.abs(d) < 0.05) return '<span class="dl flat">0.0 pts</span>';
+  return '<span class="dl ' + (d > 0 ? "up" : "down") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1) + ' pts</span>';
 }
 $("legend").innerHTML = series.map(s =>
   '<li style="--c:' + s.color + '"><span class="nm">' + esc(s.name) + '</span><span class="vl">' +
@@ -176,9 +246,9 @@ const DAY = 86400000;
 function drawChart() {
   const host = $("chart");
   const W = Math.max(320, host.clientWidth || 900);
-  const wide = W >= 640;
+  const wide = W >= 700;
   const H = wide ? 420 : 330;
-  const m = { l: 42, r: wide ? 158 : 18, t: 14, b: 34 };
+  const m = { l: 42, r: wide ? 184 : 18, t: 14, b: 34 };
   const iw = W - m.l - m.r, ih = H - m.t - m.b;
 
   const all = series.flatMap(s => s.pts.map(p => p.v));
@@ -220,9 +290,22 @@ function drawChart() {
       .sort((a, b) => a.y - b.y);
     const gap = 16;
     ends.forEach((e, i) => { e.ly = i && e.y < ends[i - 1].ly + gap ? ends[i - 1].ly + gap : e.y; });
+    let i0 = 0;
+    while (i0 < ends.length) {
+      let i1 = i0;
+      while (i1 + 1 < ends.length && ends[i1 + 1].ly - ends[i1].ly <= gap + 0.01) i1++;
+      if (i1 > i0) {
+        const grp = ends.slice(i0, i1 + 1);
+        const shift = grp.reduce((a, e) => a + (e.ly - e.y), 0) / grp.length;
+        grp.forEach(e => e.ly -= shift);
+      }
+      i0 = i1 + 1;
+    }
+    ends.forEach((e, i) => { if (i && e.ly < ends[i - 1].ly + gap) e.ly = ends[i - 1].ly + gap; });
     ends.forEach(e => {
       const v = e.s.pts[e.s.pts.length - 1].v;
-      g += '<text class="g-label" x="' + (e.x + 12) + '" y="' + (e.ly + 4) + '">' + esc(e.s.name) +
+      if (Math.abs(e.ly - e.y) > 2) g += '<polyline fill="none" stroke="' + e.s.color + '" stroke-width="1" points="' + (e.x + 7) + ',' + e.y + ' ' + (e.x + 14) + ',' + e.ly + ' ' + (e.x + 17) + ',' + e.ly + '"/>';
+      g += '<text class="g-label" x="' + (e.x + 20) + '" y="' + (e.ly + 4) + '">' + esc(e.s.name) +
            ' <tspan fill="' + e.s.color + '">' + pct1(v) + '</tspan></text>';
     });
   }
